@@ -1,0 +1,11 @@
+name: numpy-vectors-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy>=1.26
+      - jupyterlab>=4.0
+      - ipykernel
